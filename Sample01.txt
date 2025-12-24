@@ -1,0 +1,11 @@
+<root>
+  <row>
+    <globalsku>51RJ032016U</globalsku> 
+    <localsku>TLD15</localsku> 
+    <currency>CAD</currency> 
+    <pricename>CGRE12</pricename> 
+    <price>169.9900</price> 
+    <prodline>FISH</prodline>
+  </row>
+  <row>
+</root>
